@@ -1,0 +1,1 @@
+var e=`/assets/catering-DsmJthLn.jpg`;export{e as t};

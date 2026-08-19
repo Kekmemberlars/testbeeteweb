@@ -1,0 +1,1 @@
+var e=`/assets/dish-falafel-CqChM1Ps.jpg`;export{e as t};
